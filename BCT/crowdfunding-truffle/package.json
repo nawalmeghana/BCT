@@ -1,0 +1,23 @@
+{
+  "name": "crowdfunding-truffle",
+  "version": "1.0.0",
+  "main": "truffle-config.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "lite-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "lite-server": "^2.6.1",
+    "web3": "^4.16.0"
+  },
+  "devDependencies": {
+    "serve": "^14.2.5"
+  }
+}
